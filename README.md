@@ -43,7 +43,7 @@ The following tests were performed:
 Private connectivity between the two VPCs was successfully verified through ICMP testing. The controlled ICMP restriction test also confirmed that security group rules control network access.
 
 ## Documentation
-Architecture diagrams, AWS configuration screenshots, connectivity test evidence, and the final project report will be maintained in this repository.
+Architecture diagrams, AWS configuration screenshots, connectivity test evidence, and the final project report are included in this repository.
 
 ## Security Note
 No AWS passwords, access keys, private SSH keys, or other credentials are included in this repository.
