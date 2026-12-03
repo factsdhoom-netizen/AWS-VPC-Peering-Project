@@ -9,7 +9,16 @@ This project demonstrates private network connectivity between two Amazon Virtua
 - Establish VPC Peering between the two VPCs.
 - Configure route tables and security groups.
 - Verify private communication between EC2 instances.
+## Architecture Diagram
 
+![AWS VPC Peering Architecture](01-Architecture/aws-vpc-peering-architecture.png)
+
+The project uses two VPCs connected through VPC Peering:
+
+- **VPC A:** `10.10.0.0/16`
+- **VPC B:** `10.20.0.0/16`
+- **Bastion Host:** Provides SSH access to private instances.
+- **App-A and App-B:** Private EC2 instances used for connectivity testing.
 ## AWS Services Used
 - Amazon VPC
 - VPC Peering
